@@ -300,6 +300,13 @@ details.role summary::-webkit-details-marker { display: none; }
 details.role[open] .plus { transform: rotate(45deg); }
 .role-body { padding: 0 20px 18px; }
 .role-body p { margin: 0; max-width: 62ch; }
+.award {
+  justify-self: start; display: inline-flex; align-items: center; gap: 8px;
+  font-family: var(--mono); font-size: 0.78rem; font-weight: 500;
+  background: var(--accent); color: var(--accent-ink); padding: 5px 12px; border-radius: 999px;
+}
+.proj.featured { border-color: var(--accent); border-width: 2px; }
+.proj-links { display: flex; flex-wrap: wrap; gap: 16px; }
 .badge {
   display: inline-block; margin-top: 10px; font-family: var(--mono); font-size: 0.72rem;
   background: var(--accent); color: var(--accent-ink); padding: 3px 10px; border-radius: 999px;
@@ -576,7 +583,7 @@ footer .wrap { display: flex; justify-content: space-between; flex-wrap: wrap; g
       <div class="now-grid">
         <div class="now"><span class="k">building</span><span class="v">Used-Car Price Predictor with SHAP explanations</span></div>
         <div class="now"><span class="k">looking for</span><span class="v">A summer 2027 internship building real products</span></div>
-        <div class="now"><span class="k">mentoring</span><span class="v">Pink Titans outreach &amp; STEM workshops</span></div>
+        <div class="now"><span class="k">marketing</span><span class="v">Stackable, my learning app for kids aged 4 to 8</span></div>
       </div>
     </section>
 
@@ -590,6 +597,68 @@ footer .wrap { display: flex; justify-content: space-between; flex-wrap: wrap; g
         <button class="tab" type="button" data-filter="hack" aria-pressed="false">hackathon</button>
       </div>
       <div class="projects">
+        <article class="proj featured" data-tags="ml hack">
+          <svg class="thumb" viewBox="0 0 600 200" aria-hidden="true">
+            <rect x="30" y="24" width="230" height="152" rx="14" style="fill:var(--surface)"/>
+            <circle cx="52" cy="44" r="5" style="fill:var(--accent)"/>
+            <text x="64" y="48" style="fill:var(--muted);font-family:var(--mono);font-size:11px">webcam · hand tracking</text>
+            <g style="stroke:var(--accent)" stroke-width="3" stroke-linecap="round" fill="none">
+              <polyline points="130,160 120,128 112,104 106,84"/>
+              <polyline points="130,160 138,120 140,94 141,72"/>
+              <polyline points="130,160 152,124 160,100 166,82"/>
+              <polyline points="130,160 164,134 178,116 188,104"/>
+              <polyline points="130,160 104,146 86,132 74,116"/>
+            </g>
+            <g style="fill:var(--ink)">
+              <circle cx="130" cy="160" r="5"/><circle cx="106" cy="84" r="4.5"/><circle cx="141" cy="72" r="4.5"/>
+              <circle cx="166" cy="82" r="4.5"/><circle cx="188" cy="104" r="4.5"/><circle cx="74" cy="116" r="4.5"/>
+              <circle cx="120" cy="128" r="3.5"/><circle cx="138" cy="120" r="3.5"/><circle cx="152" cy="124" r="3.5"/><circle cx="164" cy="134" r="3.5"/><circle cx="104" cy="146" r="3.5"/>
+            </g>
+            <path d="M290 100 Q300 100 320 100" fill="none" style="stroke:var(--accent-soft)" stroke-width="3" stroke-dasharray="6 6"/>
+            <path d="M318 92 L330 100 L318 108" fill="none" style="stroke:var(--accent-soft)" stroke-width="3" stroke-linecap="round"/>
+            <path d="M360 96 H560 Q556 172 460 172 Q364 172 360 96Z" style="fill:var(--accent)"/>
+            <ellipse cx="460" cy="96" rx="100" ry="16" style="fill:var(--surface-2)"/>
+            <ellipse cx="460" cy="96" rx="84" ry="10" style="fill:var(--accent-soft)"/>
+            <path d="M420 96 C430 86, 470 86, 480 96 S 510 106, 500 92" fill="none" style="stroke:var(--surface)" stroke-width="3" stroke-linecap="round"/>
+            <line x1="500" y1="94" x2="540" y2="30" style="stroke:var(--ink)" stroke-width="6" stroke-linecap="round"/>
+            <path d="M548 22 L552 34 L564 38 L552 42 L548 54 L544 42 L532 38 L544 34Z" style="fill:var(--accent)"/>
+            <text x="400" y="40" style="fill:var(--ink);font-family:var(--mono);font-size:12px">gemini ✦ recipe</text>
+          </svg>
+          <span class="award">🏆 Best Use of Gemini API</span>
+          <div class="proj-head"><h3>BakeItUp</h3><span class="date">Hackathon winner · 2026</span></div>
+          <p>A baking game you play with your hands. Point your webcam at yourself, then pinch, grab, drag and stir your way through a recipe in an illustrated kitchen, so you can practise before using real ingredients.</p>
+          <p>Type any dessert and Gemini checks whether the game can make it. If it can, it writes a playable recipe; if not, it suggests one to try instead. Players then run four stages: a grocery dash for the right ingredients, measuring into the bowl, stirring in circles to mix the batter, and timing the oven so the cookies come out golden.</p>
+          <p>MediaPipe tracks hand landmarks in real time. Custom gesture recognition, coordinate mapping, collision detection and circular-motion tracking turn those movements into game actions, all in the browser with no special hardware.</p>
+          <div class="chips"><span class="chip">Gemini API</span><span class="chip">MediaPipe</span><span class="chip">Computer Vision</span><span class="chip">Gesture Recognition</span><span class="chip">Vercel</span></div>
+          <div class="proj-links"><a class="more" href="https://bakeitup-three.vercel.app/" target="_blank" rel="noopener">play it live ↗</a></div>
+        </article>
+        <article class="proj" data-tags="web">
+          <svg class="thumb" viewBox="0 0 600 200" aria-hidden="true">
+            <g style="font-family:var(--display);font-weight:800;font-size:40px" text-anchor="middle">
+              <rect x="128" y="104" width="64" height="64" rx="12" style="fill:var(--accent)"/>
+              <text x="160" y="150" fill="#fff">a</text>
+              <rect x="200" y="104" width="64" height="64" rx="12" style="fill:var(--accent-soft)"/>
+              <text x="232" y="150" style="fill:var(--ink)">b</text>
+              <rect x="164" y="32" width="64" height="64" rx="12" style="fill:var(--surface)" transform="rotate(-6 196 64)"/>
+              <text x="196" y="78" style="fill:var(--accent)" transform="rotate(-6 196 64)">1</text>
+            </g>
+            <text x="330" y="54" style="fill:var(--ink);font-family:var(--mono);font-size:13px">today's stack</text>
+            <g style="font-family:var(--mono);font-size:12px">
+              <text x="330" y="86" style="fill:var(--muted)">reading</text>
+              <rect x="410" y="76" width="150" height="12" rx="6" style="fill:var(--surface)"/><rect x="410" y="76" width="120" height="12" rx="6" style="fill:var(--accent)"/>
+              <text x="330" y="118" style="fill:var(--muted)">writing</text>
+              <rect x="410" y="108" width="150" height="12" rx="6" style="fill:var(--surface)"/><rect x="410" y="108" width="78" height="12" rx="6" style="fill:var(--accent)" opacity="0.8"/>
+              <text x="330" y="150" style="fill:var(--muted)">math</text>
+              <rect x="410" y="140" width="150" height="12" rx="6" style="fill:var(--surface)"/><rect x="410" y="140" width="104" height="12" rx="6" style="fill:var(--accent)" opacity="0.6"/>
+            </g>
+          </svg>
+          <span class="award">📣 Live · now marketing it</span>
+          <div class="proj-head"><h3>Stackable</h3><span class="date">Founder · 2026</span></div>
+          <p>A learning app with bite-size reading, writing and math lessons for kids aged 4 to 8. Lessons adapt to each child, and every child gets their own profile.</p>
+          <p>Parents can create an account so progress follows them to any device, or skip sign-up and keep progress on one device. I built and launched it, and I'm now working on marketing it to get it in front of families.</p>
+          <div class="chips"><span class="chip">Product</span><span class="chip">EdTech</span><span class="chip">User Accounts</span><span class="chip">Netlify</span><span class="chip">Marketing</span></div>
+          <div class="proj-links"><a class="more" href="https://stackable.netlify.app/" target="_blank" rel="noopener">try it live ↗</a></div>
+        </article>
         <article class="proj" data-tags="ml">
           <svg class="thumb" viewBox="0 0 600 200" aria-hidden="true">
             <line x1="0" y1="160" x2="330" y2="160" style="stroke:var(--accent-soft)" stroke-width="3" stroke-dasharray="14 10"/>
@@ -724,7 +793,7 @@ footer .wrap { display: flex; justify-content: space-between; flex-wrap: wrap; g
       <p class="file">~/off-the-clock/</p>
       <h2>when i'm not coding</h2>
       <div class="hobbies">
-        <div class="hobby"><span class="h-k">hackathons</span><p>My favourite weekend plan. A team, a deadline and too much caffeine, then something real by Sunday.</p></div>
+        <div class="hobby"><span class="h-k">hackathons</span><p>My favourite weekend plan. A team, a deadline and too much caffeine, then something real by Sunday. BakeItUp won Best Use of Gemini API.</p></div>
         <div class="hobby"><span class="h-k">baking</span><p>Cakes and treats for Baked by Faaizah, my small business since 2020.</p></div>
         <div class="hobby"><span class="h-k">rollercoasters</span><p>The bigger the drop, the better. Front row if I can get it.</p></div>
         <div class="hobby"><span class="h-k">skiing</span><p>Winter weekends on the hills.</p></div>
